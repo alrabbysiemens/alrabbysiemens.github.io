@@ -125,7 +125,7 @@ for t in TODAY.get("districts") or []:
     if not d:
         print("WARNING: unknown district in today.yml:", t["name"]); continue
     today_districts.append({"name": d["name"], "label": DISPLAY.get(d["name"], d["name"]), "bn": _BN_FIX.get(d["name"], d["bn"]),
-        "division": t.get("division", ""), "fact": t.get("fact", ""), "cx": d["cx"], "cy": d["cy"],
+        "division": t.get("division", ""), "fact": t.get("fact", ""), "geo": t.get("geo", ""), "cx": d["cx"], "cy": d["cy"],
         "lat": round(BD["lat0"] - d["cy"] / BD["ky"], 3), "lon": round(d["cx"] / BD["kx"] + BD["lon0"], 3)})
 today_start = str(TODAY.get("start_date", "2026-11-17"))
 beyond["visited_list"] = sorted(DISPLAY.get(n, n) for n in visited)

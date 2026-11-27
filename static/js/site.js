@@ -223,7 +223,7 @@
   document.querySelectorAll('.t2-map .dd').forEach(function(p){ p.classList.toggle('pick', p.getAttribute('data-n')===t.name); });
   var pin=$('t2-pin'); if(pin) pin.setAttribute('transform','translate('+t.cx+','+t.cy+')');
   $('t2-n').textContent=idx+1; $('t2-name').textContent=t.label; $('t2-bn').textContent=t.bn;
-  $('t2-div').textContent=t.division+' Division'; $('t2-fact').textContent=t.fact; $('wx-place').textContent=t.label.toUpperCase();
+  $('t2-div').textContent=t.division+' Division'; $('t2-fact').textContent=t.fact; if($('t2-geo')) $('t2-geo').textContent=t.geo||''; $('wx-place').textContent=t.label.toUpperCase();
   // Bangla date (revised Bangladesh calendar)
   var bnd=function(x){ return String(x).replace(/\d/g,function(c){return '০১২৩৪৫৬৭৮৯'[c];}); };
   function banglaDate(y,m,d){
